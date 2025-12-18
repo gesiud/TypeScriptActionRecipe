@@ -1,6 +1,7 @@
-name: The name of your action here
-description: Provide a description here
-author: Your name or organization here
+name: 'Receptura akcji dla TypeScript'
+description:
+  'Akcja GitHub, która czeka na określony czas i robi w chuj innych rzeczy'
+author: 'Grzegorz Dabrowski'
 
 # Add your action's branding here. This will appear on the GitHub Marketplace.
 branding:

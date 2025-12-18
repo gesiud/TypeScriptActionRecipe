@@ -20,6 +20,28 @@ export async function run(): Promise<void> {
 
     // Set outputs for other workflow steps to use
     core.setOutput('time', new Date().toTimeString())
+
+    core.summary
+      .addHeading('Advanced Job Summarty', 'A2')
+      .addImage('https://github.com/actions/toolkit.png', 'toolkit', {
+        width: '100',
+        height: '100'
+      })
+      .addTable([
+        [
+          {
+            data: 'Hello',
+            header: true
+          },
+          {
+            data: 'World',
+            header: true
+          }
+        ],
+        ['foo.js', 'Pass ✅'],
+        ['bar.js', 'Fail '],
+        ['test.js', 'Pass ']
+      ])
   } catch (error) {
     // Fail the workflow run if an error occurs
     if (error instanceof Error) core.setFailed(error.message)
